@@ -305,6 +305,34 @@
   margin-top: 0;
 }
 
+.dashboard-insights {
+  padding: 1rem;
+  border: 1px solid var(--app-border);
+  border-radius: var(--app-radius-xl);
+  background: var(--app-surface-muted);
+}
+
+.dashboard-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.9rem;
+}
+
+.dashboard-section-heading h3 {
+  margin: 0.15rem 0 0;
+  color: var(--app-text);
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.dashboard-section-heading p {
+  margin: 0.25rem 0 0;
+  color: var(--app-muted);
+  font-size: 0.85rem;
+}
+
 .dashboard-chip-list {
   display: flex;
   flex-wrap: wrap;

@@ -105,19 +105,17 @@ psql -U postgres -f backend/db/database/01_create_db.sql
 pnpm --dir backend run db:reset
 ```
 
-6. Levantar backend:
+6. Levantar backend y frontend juntos desde la raiz:
 
 ```bash
-pnpm --dir backend run dev
+pnpm dev
 ```
 
-7. Levantar frontend en otra terminal:
+En Windows tambien se puede hacer doble clic en `iniciar.cmd`. Para detener ambos servicios, presionar `Ctrl+C`.
 
-```bash
-pnpm --dir frontend run dev
-```
+7. Abrir `http://localhost:5173`.
 
-8. Abrir `http://localhost:5173`.
+Para ingresar desde otra computadora en la misma red, usar la direccion `Network` que muestra el iniciador, por ejemplo `http://192.168.1.25:5173`. Si Windows lo solicita, permitir el acceso de Node.js en redes privadas.
 
 ## Configuracion inicial
 
