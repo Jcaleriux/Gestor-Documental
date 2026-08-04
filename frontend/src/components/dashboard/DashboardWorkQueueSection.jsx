@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import { formatRelativeTime } from '../../utils/formatters.js';
 import EmptyState from '../common/EmptyState.jsx';
 import SectionCard from '../common/SectionCard.jsx';

@@ -7,7 +7,7 @@ import {
   Navigate,
   useLocation,
   useParams,
-} from 'react-router-dom';
+} from 'react-router';
 import {
   buildExpandedSectionsState,
   buildMobileSidebarOpen,

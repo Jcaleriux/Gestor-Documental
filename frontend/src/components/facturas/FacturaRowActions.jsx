@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import { openProtectedInNewTab } from '../../utils/protectedResources.js';
 import { FACTURAS_LABELS } from '../../utils/uiLabels.js';
 

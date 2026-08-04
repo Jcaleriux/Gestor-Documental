@@ -1,4 +1,4 @@
-import { useParams } from 'react-router-dom';
+import { useParams } from 'react-router';
 import { useTramiteDetalle } from '../useTramiteDetalle.js';
 import useTramiteResumen from '../useTramiteResumen.js';
 import { useTramiteWorkflowActions } from './useTramiteWorkflowActions.js';
