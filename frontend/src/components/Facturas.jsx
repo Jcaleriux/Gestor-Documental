@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router';
 import { useFacturas } from '../hooks/useFacturas.js';
 import { facturasApi } from '../services/facturasApi.js';
 import { useFacturasFilters } from '../hooks/facturas/useFacturasFilters.js';

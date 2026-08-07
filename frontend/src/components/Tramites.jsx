@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo } from 'react';
-import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router';
 import { useTramites } from '../hooks/useTramites';
 import { useTramitesViewModel } from '../hooks/tramites/useTramitesViewModel';
 import PageHeader from './common/PageHeader';

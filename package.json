@@ -3,9 +3,10 @@
   "private": true,
   "packageManager": "pnpm@10.33.4",
   "engines": {
-    "node": ">=20.19.0"
+    "node": ">=22.22.0"
   },
   "scripts": {
+    "dev": "node scripts/start-dev.js",
     "check:release": "pnpm --dir backend run check:release",
     "test:backend": "pnpm --dir backend run test:ci",
     "test:frontend": "pnpm --dir frontend run test:ci",

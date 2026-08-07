@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import PageHeader from '../common/PageHeader';
 import FacturaDetalleSummaryCard from './FacturaDetalleSummaryCard';
 import FacturaDetallePdfSection from './FacturaDetallePdfSection';

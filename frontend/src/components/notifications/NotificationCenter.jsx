@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import { useNotificationCenter } from '../../hooks/notifications/useNotificationCenter.js';
 import { formatRelativeTime } from '../../utils/formatters.js';
 

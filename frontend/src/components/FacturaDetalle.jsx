@@ -1,4 +1,4 @@
-import { useParams, useSearchParams } from 'react-router-dom';
+import { useParams, useSearchParams } from 'react-router';
 import { useFacturaDetalle } from '../hooks/useFacturaDetalle';
 import LoadingState from './common/LoadingState';
 import { LOADING_LABELS } from '../utils/uiLabels';
