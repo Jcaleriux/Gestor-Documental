@@ -22,12 +22,13 @@ describe('exploradorDocumentosRepository', () => {
     expect(sql).not.toContain("LIKE LOWER('%Acme%')");
   });
 
-  test('pagina despues de construir el alcance por sociedad', async () => {
+  test('pagina sin repetir el conteo del resumen para la sociedad', async () => {
     pool.query.mockResolvedValueOnce({ rows: [] });
 
     await repository.listDocumentos({ sociedadId: 7, filters: {}, page: 2, pageSize: 25 });
 
     const [sql, params] = pool.query.mock.calls[0];
+    expect(sql).not.toContain('COUNT(*) OVER()');
     expect(sql).toContain('LIMIT $2 OFFSET $3');
     expect(params).toEqual([7, 25, 25]);
   });

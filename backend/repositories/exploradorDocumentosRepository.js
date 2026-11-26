@@ -214,7 +214,7 @@ const listDocumentos = async ({ page, pageSize, ...scope }) => {
   const { rows } = await pool.query(
     `
     WITH base AS (${sql})
-    SELECT base.*, COUNT(*) OVER()::int AS total_filtrado
+    SELECT base.*
     FROM base
     ORDER BY fecha_emision DESC NULLS LAST, id DESC
     LIMIT ${limitParam} OFFSET ${offsetParam}
